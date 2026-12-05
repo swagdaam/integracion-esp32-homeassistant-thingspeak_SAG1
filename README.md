@@ -1,0 +1,1 @@
+# integracion-esp32-homeassistant-thingspeak_SAG1
